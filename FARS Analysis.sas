@@ -781,21 +781,21 @@ run;
 
 *title height=1.25 "Figure #: Fatal Accidents in United States by Season";
 *title2 height=1.2 'Summer (n=11010)';
-proc sgmap plotdata=work.Spring noautolegend;
+proc sgmap plotdata=work.Summer noautolegend;
 OPENSTREETMAP;
 scatter x=long y=lat / markerattrs=(size=2px symbol=CircleFilled color='#9FA221') transparency=0.5;
 run;
 
 *title height=1.25 "Figure #: Fatal Accidents in United States by Season";
 *title2 height=1.2 'Fall (n=10257)';
-proc sgmap plotdata=work.Spring noautolegend;
+proc sgmap plotdata=work.Fall noautolegend;
 OPENSTREETMAP;
 scatter x=long y=lat / markerattrs=(size=2px symbol=CircleFilled color='#E26A44') transparency=0.5;
 run;
 
 *title height=1.25 "Figure #: Fatal Accidents in United States by Season";
 *title2 height=1.2 'Winter (n=7956)';
-proc sgmap plotdata=work.Spring noautolegend;
+proc sgmap plotdata=work.Winter noautolegend;
 OPENSTREETMAP;
 scatter x=long y=lat / markerattrs=(size=2px symbol=CircleFilled color='#3C6087') transparency=0.5;
 run;
